@@ -1,2 +1,6 @@
 ## Task 6: Creating an Executive summary page 
 This task consisted of providing an overview of the company's performance as a whole. The first visual created were three card visuals that display total orders, total profit & total revenue. The next visual is a duplicate line chart from the Customer Detail Page but displaying [Total Revenue] over time (Date hierarchy) with the  Start of Year, Start of Quarter and Start of Month levels displayed. Furthermore, a pair of donut charts were added which displayed [Total Revenue] broken down by Store[Country] & Store[Store Type]. Following this a Cluster Bar Chart was created displaying the [Total Orders] broken down by Products[Category]. Finally, a couple of KPI's visuals were created to display qaurterly revenue, profit & orders with a target of a 5% growth compared to previous quarter (pic 5).
+
+## Picture 5 
+A picture of the Executive Summary Page
+![Executive summary page with kpi's](https://github.com/user-attachments/assets/5888b802-7a84-46c6-9b1e-927311a5e8c5)
