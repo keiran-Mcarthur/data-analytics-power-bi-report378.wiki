@@ -1,2 +1,5 @@
 ## Task 2: Importing and transforming tables in Power BI 
 Before any analysis took place I first imported the required tables(Orders, Products, Stores & Customers) using the the get data button in the home tab. After importing each table individually I then loaded the tables to be transformed using the transform data button (Pic 1) then after completeing the required transformation I rename columns and the table names to ensure that they were in line with Power Bi naming conventions then clicked close & apply to save the change. An example of some of the transformation that I made was in the Orders table were I separated data and time into separate coloums using the split coloumn function and split the column using the a common delimiter (,). I also remove duplicates from the product_code column in the Products table by selecting the column and clicking remove column and selecting remove duplicates. 
+
+A picture of the Proudcts table ready to be transformed
+![apen 1](https://github.com/user-attachments/assets/96c882c0-622b-4802-bd06-ebee396b9856)
