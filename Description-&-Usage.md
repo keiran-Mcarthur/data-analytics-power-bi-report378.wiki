@@ -1,1 +1,2 @@
-Welcome to the data-analytics-power-bi-report378 wiki!
+## Description 
+The aim of this project is to complete a power Bi report of a medium sized international retailer. So Far I imported and transformed the required tables to complete the project. Futhermore, I have learnt how to build detail visuals to dispaly trends and findings whilst also learing the importance of using the right visual type to display to data. Another important aspect that I have learnt when using Power Bi is the importance of variables relationships and how it effect calculates in the the Data pane.
