@@ -1,2 +1,6 @@
 ## Task 7: Create Product Details Page
 This Task consists of providing details of which products in the inventory are doing well with the option to filter by product and region. The first visual created were three gauges displaying the current-quarter performance of orders, revenue and profit against a  10% quarterly growth target from the previous quarter (pic 6). The next visual created was an area chart which visualise how different Product Categories where performing over time in terms of revenue. Futhermore, a top 10 products table was created that included product description, Total Revenue, Total Customers, Total Profits and Prfits per Order. Finally, a scatter graph was created to display total quantity sold (Orders[Total Quantity]) vs  Products[Profit per Item] along with filter state cards and a slicer toolbar. The filter state cards was create to show to the state of filter when they are being applied. The Slicer toolbar was created on the right hand side of the canvas to allow for multiple filtering without having multiple slicers, Which included Products[Category] and Stores[Country].
+
+## Picture 6 
+A picture of the Product Detail Page 
+![Product detail page with guages](https://github.com/user-attachments/assets/f9f94084-7402-45af-b848-a19aee689187)
