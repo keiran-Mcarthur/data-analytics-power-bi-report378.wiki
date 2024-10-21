@@ -5,3 +5,7 @@ This task consists of ensuring that only certain visuals filtered certain visual
 ## Pictue 9
 A picture of a visual interaction with other visuals 
 ![visual interaction picture](https://github.com/user-attachments/assets/3681839a-6755-4d21-85c4-668718d52dad)
+## Picture 10
+A picture of navigation buttons
+![20240927_161149](https://github.com/user-attachments/assets/ca8de7bd-806e-4541-8d7c-3c1b14a6f6b1)
+
