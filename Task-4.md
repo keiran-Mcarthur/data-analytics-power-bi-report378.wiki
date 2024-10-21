@@ -1,1 +1,2 @@
-j
+## Task 4: Setting up the Report 
+This Task consisted of creating the report pages(Executive Summary, Customer Detail, Product Detail, Stores Map) that will be used to the display the finding, with a navigation bar which will be used to navigate through the pages and was created using insert shapes and designing a rectangle on the left side of the canvas. 
