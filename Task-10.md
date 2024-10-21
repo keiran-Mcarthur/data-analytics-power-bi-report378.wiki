@@ -1,0 +1,2 @@
+## Task 10: 
+This task consisted of using SQL to allow users you do not have access to Power BI to access the results of the analyses. The First step was to connect to the SQL sever by using the credentials from VScode, Then once a connection was made the tables were checked by printing a list of the tables in the dataset and list of columns in each table. After this Queries began to be run on the database to answer the desired questions. 
